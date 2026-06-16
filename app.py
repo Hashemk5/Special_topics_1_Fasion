@@ -7,7 +7,9 @@ import numpy as np
 from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing import image
 from PIL import Image
+from dotenv import load_dotenv
 
+load_dotenv()
 API_KEY = os.getenv("OPENWEATHER_API_KEY")
 MODEL_PATH = "models/weather_classifier.keras"
 
