@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+Pillow
+streamlit
+pymongo
+requests
+pyspark
+kagglehub

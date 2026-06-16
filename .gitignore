@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local config and secrets
+.env
+.streamlit/secrets.toml
+
+# IDE files
+.idea/
+.vscode/
+
+# Generated data and model artifacts
+data/
+models/
+*.keras
+*.h5
+*.pkl
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
